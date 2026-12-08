@@ -1,0 +1,66 @@
+{
+  "suite_1_delta_mono": {
+    "degenerate_H_covariance": true,
+    "noncomm_frechet_trace": "0",
+    "deltaX_exact_rel_entropy_loss": "log(2/3)",
+    "deltaX_exact_frobenius_loss": "-2/5"
+  },
+  "suite_2_fourier_envelope": {
+    "l1_norm": "2/lam",
+    "lorentzian_gamma_w": "2*f_eps*lam/(lam**2 + omega**2)",
+    "zero_freq_saturation": "2*f_eps/lam",
+    "stretching_memory_gamma0": "2*eps + 2"
+  },
+  "suite_3_dual_ripu_directionality": {
+    "boltzmann_prefactors": {
+      "1/1": "2/1",
+      "1/2": "25/32",
+      "1/3": "50/81",
+      "1/4": "289/512"
+    },
+    "qutrit_exact_ratio": "eta**2",
+    "qutrit_eta_1_32_ratio": "1/1024",
+    "qutrit_dark_subspace_loss": "0",
+    "qutrit_common_coherence": "-4*log(2)/5 + 3*log(3)/5"
+  },
+  "suite_4_omega0_multichannel_sech": {
+    "multichannel_E_exact": "20817/50",
+    "v1_appendixA_refutation_E": "0",
+    "v1_appendixA_refutation_rhs": "1/4",
+    "paired_recovery_E": "1/2",
+    "sech_rational_table": {
+      "1/1": "1",
+      "1/2": "4/5",
+      "1/3": "3/5",
+      "1/4": "8/17",
+      "1/5": "5/13"
+    }
+  },
+  "suite_5_nonlinear_two_level_floor": {
+    "gp_formula": "log((2*sqrt(u) + 1)/(1 - 2*sqrt(u)))/(2*sqrt(u))",
+    "taylor_match_order_5": true,
+    "gpp_at_1_16": "64/3 - log(43046721)",
+    "strict_convexity_samples": [
+      {
+        "x0": "0",
+        "x1": "1/2",
+        "strictly_gt_1": true
+      },
+      {
+        "x0": "1/5",
+        "x1": "3/5",
+        "strictly_gt_1": true
+      },
+      {
+        "x0": "2/5",
+        "x1": "4/5",
+        "strictly_gt_1": true
+      },
+      {
+        "x0": "3/10",
+        "x1": "9/10",
+        "strictly_gt_1": true
+      }
+    ]
+  }
+}
