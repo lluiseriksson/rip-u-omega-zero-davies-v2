@@ -349,8 +349,62 @@ def verify_suite_4_omega0_multichannel_and_sech() -> dict[str, object]:
 
     assert sech_table == {"1/1": "1", "1/2": "4/5", "1/3": "3/5", "1/4": "8/17", "1/5": "5/13"}
 
+    # 6. Skew-adjointness of L_H^#(O) = i[K, O] and simultaneous +/-omega multi-channel complex-O identity
+    K_ham = sp.diag(0, 1, 3)
+    ham_inner = kms_inner(s_mat, O, I_UNIT * mat_comm(K_ham, O))
+    assert sp.re(ham_inner) == 0
+    assert sp.im(ham_inner) != 0
+    O_herm_check = O + mat_dag(O)
+    assert kms_inner(s_mat, O_herm_check, I_UNIT * mat_comm(K_ham, O_herm_check)) == 0
+
+    U_mc = sp.Rational(1, 5) * sp.Matrix([[3, 4 * I_UNIT], [4 * I_UNIT, 3]])
+    assert sp.simplify(mat_dag(U_mc) * U_mc - sp.eye(2)) == sp.zeros(2, 2)
+    g1_mc, g2_mc = sp.Rational(7, 2), sp.Rational(3, 4)
+    D_mc = sp.diag(g1_mc, g2_mc)
+    q_mc = HALF
+    Gamma_p = sp.simplify(U_mc * D_mc * mat_dag(U_mc))
+    Gamma_m = sp.simplify(q_mc**2 * Gamma_p.T)
+    assert sp.simplify(Gamma_m - U_mc.conjugate() * (q_mc**2 * D_mc) * mat_dag(U_mc.conjugate())) == sp.zeros(2, 2)
+
+    s3_mc = sp.diag(1, q_mc, q_mc**2)
+    S1p = sp.Matrix([[0, 2, 0], [0, 0, 1 + I_UNIT], [0, 0, 0]])
+    S2p = sp.Matrix([[0, -1 + 2 * I_UNIT, 0], [0, 0, 3], [0, 0, 0]])
+    Sp_mc = [S1p, S2p]
+    Sm_mc = [mat_dag(S1p), mat_dag(S2p)]
+    for A_op in Sp_mc:
+        assert sp.simplify(s3_mc * A_op - (1 / q_mc) * A_op * s3_mc) == sp.zeros(3, 3)
+
+    L_heis_mc = sp.zeros(3, 3)
+    for a in range(2):
+        for b in range(2):
+            L_heis_mc += Gamma_p[a, b] * (
+                mat_dag(Sp_mc[a]) * O * Sp_mc[b]
+                - HALF * (mat_dag(Sp_mc[a]) * Sp_mc[b] * O + O * mat_dag(Sp_mc[a]) * Sp_mc[b])
+            )
+            L_heis_mc += Gamma_m[a, b] * (
+                mat_dag(Sm_mc[a]) * O * Sm_mc[b]
+                - HALF * (mat_dag(Sm_mc[a]) * Sm_mc[b] * O + O * mat_dag(Sm_mc[a]) * Sm_mc[b])
+            )
+    E_mc_direct = sp.simplify(-kms_inner(s3_mc, O, L_heis_mc))
+    L_p_rot = [sum((sp.conjugate(U_mc[b, j]) * Sp_mc[b] for b in range(2)), sp.zeros(3, 3)) for j in range(2)]
+    L_m_rot = [sum((U_mc[b, j] * Sm_mc[b] for b in range(2)), sp.zeros(3, 3)) for j in range(2)]
+    for j in range(2):
+        assert sp.simplify(L_m_rot[j] - mat_dag(L_p_rot[j])) == sp.zeros(3, 3)
+    gs_mc = [g1_mc, g2_mc]
+    E_mc_formula = sp.simplify(
+        HALF * sum(
+            (q_mc * gs_mc[j])
+            * (kms_norm_sq(s3_mc, mat_comm(L_p_rot[j], O)) + kms_norm_sq(s3_mc, mat_comm(L_m_rot[j], O)))
+            for j in range(2)
+        )
+    )
+    assert sp.simplify(E_mc_direct - E_mc_formula) == 0
+    assert E_mc_direct == sp.Rational(118647, 320)
+
     return {
         "multichannel_E_exact": str(E_direct),
+        "multichannel_nonzero_omega_E_exact": str(E_mc_direct),
+        "hamiltonian_skew_adjoint_re_zero": True,
         "v1_appendixA_refutation_E": str(E_nonherm),
         "v1_appendixA_refutation_rhs": str(comm_rhs),
         "paired_recovery_E": str(E_paired),

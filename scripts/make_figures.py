@@ -157,7 +157,7 @@ def make_fig2() -> None:
     ax2.text(0.0085, 0.16, r"At $\eta=0$: exact dark subspace" + "\n" + r"$\kappa_\downarrow(\epsilon) = 0 < \kappa_\uparrow(\epsilon)$",
              fontsize=8.0, bbox=dict(boxstyle="round,pad=0.3", fc="#f8f9fa", ec="#aaaaaa", lw=0.7))
 
-    ax2.set_title(r"(b) Qutrit $\mathrm{REG}^+$ Directionality (Theorem 4.4)")
+    ax2.set_title(r"(b) Qutrit $\mathrm{REG}^+$ Directionality (Theorem 4.5)")
     ax2.set_xlabel(r"Coupling asymmetry parameter $\eta$")
     ax2.set_ylabel(r"Upper bound on $\kappa_\downarrow(\epsilon)\,/\,\kappa_\uparrow(\epsilon)$")
     ax2.set_xlim(0.006, 1.15)

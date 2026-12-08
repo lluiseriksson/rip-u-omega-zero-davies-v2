@@ -41,6 +41,9 @@ def test_suite_3_dual_ripu_and_directionality() -> None:
 
 def test_suite_4_omega0_multichannel_and_sech() -> None:
     res = exact_verify.verify_suite_4_omega0_multichannel_and_sech()
+    assert res["multichannel_E_exact"] == "20817/50"
+    assert res["multichannel_nonzero_omega_E_exact"] == "118647/320"
+    assert res["hamiltonian_skew_adjoint_re_zero"] is True
     assert res["v1_appendixA_refutation_E"] == "0"
     assert res["v1_appendixA_refutation_rhs"] == "1/4"
     assert res["paired_recovery_E"] == "1/2"

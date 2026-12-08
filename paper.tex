@@ -56,7 +56,7 @@ and Falsification Protocols}
 \maketitle
 
 \begin{abstract}
-We establish a self-contained, machine-checked finite-dimensional theory of the dynamic hinge in typed separation-to-rate-to-power pipelines under weak-coupling Markovian Davies dynamics, resolving every mathematical, formalization-boundary, and falsifiability gap of Version~1 of \texttt{ARR-2026-53WA9C4RB39JRRXF}. First, for arbitrary (possibly degenerate) system Hamiltonians $H$, we prove Bohr-sector invariance and unconditional $\Delta_H$-monotonicity ($\Delta_H$-MONO) together with the exact non-commutative Fr\'echet-integral derivative identity $\dot{C}_{\Delta_H,\mathrm{loss}}(\rho) = -\Tr[\Lin(\rho)(\log\rho - \log\Delta_H[\rho])]$ (repairing Version~1's false assumption that the energy-pinched algebra is commutative), and we refute general $\Delta$-MONO for $\Delta \neq \Delta_H$ via an exact one-qubit witness with $\dot{C}_{\Delta_X,\mathrm{loss}}(\rho) = -\log(3/2) < 0$ (Frobenius coherence loss rate $-2/5$). Second, under a factorized bath-correlation envelope ($\CORR$), we pair Fourier-envelope inheritance with an exact exponential-correlator saturation witness at $\omega = 0$ and a stretching-memory falsifier, and establish dual upper envelopes (RIP-U): a sharpened global nonlinear $\BRIDGE$-P bound reducing Version~1's constant by an exact factor of~$2$, and a new temperature-uniform, $c_{\min}$-free, $\lambda_{\min}(\sigma)$-free linearized RIP-U theorem via exact Boltzmann--commutator cancellation $\frac{1}{2}\sqrt{\gamma(\omega)\gamma(-\omega)}\cdot 4\cosh^2(\beta\omega/4) = \frac{1}{2}(1+e^{-\beta|\omega|/2})^2\gamma(|\omega|) \le 2\gamma(|\omega|)$, showing that $\omega = 0$ uniquely attains the maximal prefactor~$2$. Third, we prove an exact parametric directionality separation $\kappa_\downarrow(\epsilon)/\kappa_\uparrow(\epsilon) \le \eta^2$ inside a single $\REG^+$ qutrit family ($\eta = 1/32 \Rightarrow 1/1024 < 10^{-3}$; exact dark subspace $\kappa_\downarrow = 0 < \kappa_\uparrow$ at $\eta = 0$). Fourth, we develop the full multi-channel $\omega = 0$ obstruction theory: KMS detailed balance at $\omega = 0$ forces the rate matrix $\Gamma(0)$ to be real symmetric positive semidefinite, yielding the exact complex-matrix identity $\Edir_\sigma^{(0)}(O) = \frac{1}{2}\sum_r \mu_r \|[K_r, O]\|_{2,\sigma}^2$; we refute Version~1 Appendix~A's false non-Hermitian claim via an exact $2\times 2$ nilpotent counterexample ($0 \neq 1/4$ and broken stationarity), prove KMS-paired recovery for $A + A^\dagger$, and prove the exact observable-independent deviation law $\Edir_\sigma^{(\pm\omega)}(O)/\Edir_{\mathrm{naive}}^{(\pm\omega)}(O) = \sech(\beta\omega/2)$ at $\omega \neq 0$ (equality if and only if $\beta\omega = 0$). Finally, we diagonalize $\Edir_\sigma^{(0)}$ in the matrix-unit basis, characterize $\ker\Edir_\sigma^{(0)}$ as the commutant $\{K_r:\mu_r>0\}'$, and prove an unconditional nonlinear two-level and block-direct-sum RIP-L lower floor $r(\rho) \ge r^{(0)}(\rho) > 2\Gamma_0 = \|\Delta s_{12}\|_{\Gamma(0)}^2$ via strict convexity of $g(u) = h_2(\frac{1}{2}) - h_2(\frac{1}{2}+\sqrt{u})$. All 38 algebraic, complex-matrix, and counterexample theorems are formally verified in standalone zero-Mathlib Lean~4.36.0 (\texttt{-DwarningAsError=true}, 0~\texttt{sorry}, 0~\texttt{native\_decide}, standard axioms only) and corroborated by an AST-audited zero-float Python/SymPy suite (5 suites, 6/6 \texttt{pytest -W error}).
+We establish a self-contained, machine-checked finite-dimensional theory of the dynamic hinge in typed separation-to-rate-to-power pipelines under weak-coupling Markovian Davies dynamics, resolving every mathematical, formalization-boundary, and falsifiability gap of Version~1 of \texttt{ARR-2026-53WA9C4RB39JRRXF}. First, for arbitrary (possibly degenerate) system Hamiltonians $H$, we prove Bohr-sector invariance and unconditional $\Delta_H$-monotonicity ($\Delta_H$-MONO) together with the exact non-commutative Fr\'echet-integral derivative identity $\dot{C}_{\Delta_H,\mathrm{loss}}(\rho) = -\Tr[\Lin(\rho)(\log\rho - \log\Delta_H[\rho])]$ (repairing Version~1's false assumption that the energy-pinched algebra is commutative), and we refute general $\Delta$-MONO for $\Delta \neq \Delta_H$ via an exact one-qubit witness with $\dot{C}_{\Delta_X,\mathrm{loss}}(\rho) = -\log(3/2) < 0$ (Frobenius coherence loss rate $-2/5$). Second, under a factorized bath-correlation envelope ($\CORR$), we pair Fourier-envelope inheritance with an exact exponential-correlator saturation witness at $\omega = 0$ and a stretching-memory falsifier, and establish dual upper envelopes (RIP-U): a sharpened global nonlinear $\BRIDGE$-P bound reducing Version~1's constant by an exact factor of~$2$, and a new temperature-uniform, $c_{\min}$-free, $\lambda_{\min}(\sigma)$-free linearized RIP-U theorem via exact Boltzmann--commutator cancellation $\frac{1}{2}\sqrt{\gamma(\omega)\gamma(-\omega)}\cdot 4\cosh^2(\beta\omega/4) = \frac{1}{2}(1+e^{-\beta|\omega|/2})^2\gamma(|\omega|) \le 2\gamma(|\omega|)$, showing that $\omega = 0$ uniquely attains the maximal prefactor~$2$. Third, we prove an exact parametric directionality separation $\kappa_\downarrow(\epsilon)/\kappa_\uparrow(\epsilon) \le \eta^2$ inside a single $\REG^+$ qutrit family ($\eta = 1/32 \Rightarrow 1/1024 < 10^{-3}$; exact dark subspace $\kappa_\downarrow = 0 < \kappa_\uparrow$ at $\eta = 0$). Fourth, we develop the full multi-channel $\omega = 0$ obstruction theory: KMS detailed balance at $\omega = 0$ forces the rate matrix $\Gamma(0)$ to be real symmetric positive semidefinite, yielding the exact complex-matrix identity $\Edir_\sigma^{(0)}(O) = \frac{1}{2}\sum_r \mu_r \|[K_r, O]\|_{2,\sigma}^2$; we refute Version~1 Appendix~A's false non-Hermitian claim via an exact $2\times 2$ nilpotent counterexample ($0 \neq 1/4$ and broken stationarity), prove KMS-paired recovery for $A + A^\dagger$, and prove the exact observable-independent deviation law $\Edir_\sigma^{(\pm\omega)}(O)/\Edir_{\mathrm{naive}}^{(\pm\omega)}(O) = \sech(\beta\omega/2)$ at $\omega \neq 0$ (equality if and only if $\beta\omega = 0$). Finally, we diagonalize $\Edir_\sigma^{(0)}$ in the matrix-unit basis, characterize $\ker\Edir_\sigma^{(0)}$ as the commutant $\{K_r:\mu_r>0\}'$, and prove an unconditional nonlinear two-level and block-direct-sum RIP-L lower floor $r(\rho) \ge r^{(0)}(\rho) > 2\Gamma_0 = \|\Delta s_{12}\|_{\Gamma(0)}^2$ (for coherent full-rank states with strictly positive $\omega = 0$ block dephasing) via strict convexity of $g(u) = h_2(\frac{1}{2}) - h_2(\frac{1}{2}+\sqrt{u})$. All 38 algebraic, complex-matrix, and counterexample theorems are formally verified in standalone zero-Mathlib Lean~4.36.0 (\texttt{-DwarningAsError=true}, 0~\texttt{sorry}, 0~\texttt{native\_decide}, standard axioms only) and corroborated by an AST-audited zero-float Python/SymPy suite (5 suites, 6/6 \texttt{pytest -W error}).
 \end{abstract}
 
 \section{Scope, Parameter Discipline, and Relation to Version~1 and Companion Records}
@@ -67,7 +67,7 @@ Typed pipelines connecting geometric separation $\epsilon$ to decoherence rates 
 \item \textbf{Degenerate-spectrum bug in the derivative identity:} Version~1 Lemma~2.8 claimed that $\frac{d}{dt}\log\Delta_H[\rho_t]$ lies in a ``commutative'' pinched algebra. Whenever $H$ has degenerate eigenvalues---the exact setting where nontrivial non-diagonal $\omega = 0$ jump operators $S(0)$ exist---the energy-pinched algebra $\mathcal{A}_H = \{X : \Delta_H(X) = X\}$ is block-diagonal and \emph{non-commutative}. Theorem~\ref{thm:deriv_identity} repairs this rigorously using the integral representation of the Fr\'echet derivative of the matrix logarithm.
 \item \textbf{Redundant factor of $2$ and $1/c_{\min}$ blow-up in $\BRIDGE$-P:} Version~1 Proposition~4.5 bounded $\|\log\rho - \log\Delta_H[\rho]\|_\infty$ by $2\log(1/p_{\min})$ instead of the sharp width $\log(1/p_{\min})$, and its constant diverged as $c_{\min}^{-1}$ near incoherent states. We sharpen the global nonlinear constant by an exact factor of~$2$ (Theorem~\ref{thm:bridge_p}) and prove a new \emph{temperature-uniform, $c_{\min}$-free, $\lambda_{\min}(\sigma)$-free linearized RIP-U bound} via exact Boltzmann--commutator cancellation (Theorem~\ref{thm:linearized_ripu}).
 \item \textbf{False non-Hermitian claim in Version~1 Appendix~A and omitted multi-channel $\Gamma(0)$:} Version~1 Appendix~A asserted that replacing $S(0)^2$ by $S(0)^\dagger S(0)$ yields the same commutator identity for general non-Hermitian $S(0)$, and Section~5 dropped the bath-correlator matrix indices $(\alpha,\beta)$ introduced in Section~3. Theorem~\ref{thm:nonherm_refute} explicitly refutes that claim on a $2\times 2$ rational nilpotent witness (both the commutator identity and Gibbs stationarity fail), Theorem~\ref{thm:paired_recovery} establishes exact KMS-paired recovery for $A + A^\dagger$, and Theorem~\ref{thm:multichannel_omega0} proves that KMS detailed balance at $\omega = 0$ forces the multi-channel rate matrix $\Gamma(0)$ to be \emph{real symmetric positive semidefinite}, yielding the exact complex-matrix multi-channel Dirichlet identity.
-\item \textbf{Unproved $\omega \neq 0$ deviation law:} Version~1 Remark~5.10 only noted numerical ``20\% to 57\%'' deviations of the plain-commutator formula at $\omega \neq 0$ and quoted an earlier non-manifestly-positive expression. Theorem~\ref{thm:sech_law} proves the exact observable-independent ratio law $\Edir_\sigma^{(\pm\omega)}(O)/\Edir_{\mathrm{naive}}^{(\pm\omega)}(O) = \sech(\beta\omega/2)$ for every Hermitian observable $O$, aligned with the corrected symmetric Bohr-channel decomposition of companion~\cite{ErikssonDaviesInterface2026}.
+\item \textbf{Unproved} $\omega \neq 0$ \textbf{deviation law:} Version~1 Remark~5.10 only noted numerical ``20\% to 57\%'' deviations of the plain-commutator formula at $\omega \neq 0$ and quoted an earlier non-manifestly-positive expression. Theorem~\ref{thm:sech_law} proves the exact observable-independent ratio law $\Edir_\sigma^{(\pm\omega)}(O)/\Edir_{\mathrm{naive}}^{(\pm\omega)}(O) = \sech(\beta\omega/2)$ for every Hermitian observable $O$, aligned with the corrected symmetric Bohr-channel decomposition of companion~\cite{ErikssonDaviesInterface2026}.
 \item \textbf{Gap between linearized witness floors and nonlinear lower envelopes $\kappa_\downarrow(\epsilon)$:} Version~1 Corollary~5.7 gave only a linearized observable floor. Theorem~\ref{thm:nonlinear_floor} proves an \emph{unconditional nonlinear lower envelope} $r(\rho) \ge r^{(0)}(\rho) > 2\Gamma_0 = \|\Delta s_{12}\|_{\Gamma(0)}^2$ on all full-rank coherent qubit states and full-rank $2\times 2$ block-direct-sum states, sharp as coherence vanishes, while explicitly leaving general $d \ge 3$ non-block modified logarithmic Sobolev inequalities (MLSI) open.
 \item \textbf{Unwitnessed falsifiers and absent formal verification:} Every falsifier in Version~1 Table~1 is now backed by an explicit proved theorem, a standalone zero-Mathlib Lean~4.36.0 proof (38 audited theorems over exact complex matrices $M_d(\mathbb{Q}[i])$), and an AST-audited zero-float Python/SymPy verification suite.
 \end{enumerate}
@@ -180,7 +180,7 @@ The two non-commutative cancellations in the proof above---using~\eqref{eq:frech
 
 \begin{theorem}[Refutation of General $\Delta$-MONO for $\Delta \neq \Delta_H$]
 \label{thm:delta_x_refute}
-Consider the one-qubit Davies generator $\Lin(X) = 4\mathcal{D}_{|0\rangle\langle 1|}(X) + \mathcal{D}_{|1\rangle\langle 0|}(X)$ with faithful Gibbs stationary state $\sigma = \operatorname{diag}(4/5, 1/5)$ ($\beta\omega_0 = \log 4$), the non-energy $\sigma_x$-basis pinching $\Delta_X(X) := |+\rangle\langle +|X|+\rangle\langle +| + |-\rangle\langle -|X|-\rangle\langle -|$, and the full-rank state $\rho := \operatorname{diag}(3/5, 2/5)$. Then:
+Consider the one-qubit Davies generator $\Lin(X) = -i[H + H_{\mathrm{LS}}, X] + 4\mathcal{D}_{|0\rangle\langle 1|}(X) + \mathcal{D}_{|1\rangle\langle 0|}(X)$ with $H = \operatorname{diag}(0, \omega_0)$, $[H_{\mathrm{LS}}, H] = 0$, and faithful Gibbs stationary state $\sigma = \operatorname{diag}(4/5, 1/5)$ ($\beta\omega_0 = \log 4$), the non-energy $\sigma_x$-basis pinching $\Delta_X(X) := |+\rangle\langle +|X|+\rangle\langle +| + |-\rangle\langle -|X|-\rangle\langle -|$, and the full-rank state $\rho := \operatorname{diag}(3/5, 2/5)$. Then:
 \begin{enumerate}
 \item[(i)] $\Delta_X$ fails covariance with $\Lin$: $(\Delta_X(\Lin(\rho)))_{00} = 0 \neq \frac{3}{2} = (\Lin(\Delta_X(\rho)))_{00}$.
 \item[(ii)] For all $t \ge 0$, $T_t(\rho) = \operatorname{diag}(p(t), 1-p(t))$ with $p(t) = \frac{4}{5} - \frac{1}{5} e^{-5t}$ and $\Delta_X[T_t(\rho)] = \frac{1}{2}I$, while $\dot{p}(0) = +1 > 0$.
@@ -193,7 +193,7 @@ Consider the one-qubit Davies generator $\Lin(X) = 4\mathcal{D}_{|0\rangle\langl
 \end{enumerate}
 \end{theorem}
 \begin{proof}
-Direct matrix evaluation gives $\Lin(\rho) = \operatorname{diag}(1, -1)$, $\Delta_X(\rho) = \frac{1}{2}I$, $\Delta_X(\Lin(\rho)) = 0$, and $\Lin(\frac{1}{2}I) = \operatorname{diag}(\frac{3}{2}, -\frac{3}{2})$ (verified in Lean~4.36.0: \lthm{qubit_deltaX_noncommute_witness}, \lthm{qubit_deltaX_coherence_creation_witness}). Along the exact trajectory $p(t) = \frac{4}{5} - \frac{1}{5}e^{-5t}$, $C_{\Delta_X}(T_t(\rho)) = \log 2 + p(t)\log p(t) + (1-p(t))\log(1-p(t))$, whose negative $t$-derivative at $t=0$ is $-\dot{p}(0)\log(p(0)/(1-p(0))) = -\log(3/2) < 0$, and $-2\Tr((\rho-\Delta_X(\rho))\Lin(\rho)) = -2(\frac{1}{10}\cdot 1 + (-\frac{1}{10})\cdot(-1)) = -\frac{2}{5} < 0$.
+Since $H + H_{\mathrm{LS}}$ is diagonal, $-i[H + H_{\mathrm{LS}}, \cdot]$ annihilates $\rho$, $\frac{1}{2}I$, and every diagonal $T_t(\rho)$; direct matrix evaluation then gives $\Lin(\rho) = \operatorname{diag}(1, -1)$, $\Delta_X(\rho) = \frac{1}{2}I$, $\Delta_X(\Lin(\rho)) = 0$, and $\Lin(\frac{1}{2}I) = \operatorname{diag}(\frac{3}{2}, -\frac{3}{2})$ (verified in Lean~4.36.0: \lthm{qubit_deltaX_noncommute_witness}, \lthm{qubit_deltaX_coherence_creation_witness}). Along the exact trajectory $p(t) = \frac{4}{5} - \frac{1}{5}e^{-5t}$, $C_{\Delta_X}(T_t(\rho)) = \log 2 + p(t)\log p(t) + (1-p(t))\log(1-p(t))$, whose negative $t$-derivative at $t=0$ is $-\dot{p}(0)\log(p(0)/(1-p(0))) = -\log(3/2) < 0$, and $-2\Tr((\rho-\Delta_X(\rho))\Lin(\rho)) = -2(\frac{1}{10}\cdot 1 + (-\frac{1}{10})\cdot(-1)) = -\frac{2}{5} < 0$.
 \end{proof}
 
 \section{Correlator Envelope Inheritance, Exact Saturation, and Falsification}
@@ -218,7 +218,7 @@ Define the Fourier rate coefficients $\gamma_{\alpha\beta}(\omega;\epsilon) := \
   \Tr\Gamma(\omega;\epsilon) \le \left(\sum_{\alpha=1}^m \|g_{\alpha\alpha}\|_{L^1}\right) f(\epsilon),
 \end{equation}
 and $\|\Gamma(\omega;\epsilon)\|_\op \le \|\Gamma(\omega;\epsilon)\|_F \le \bigl(\sum_{\alpha,\beta} \|g_{\alpha\beta}\|_{L^1}^2\bigr)^{1/2} f(\epsilon)$.
-\item[(ii)] \emph{(Exact Saturation Witness)} For the exponential correlator $G(t;\epsilon) = f(\epsilon) e^{-\lambda|t|}$ ($\lambda > 0$), $\|g\|_{L^1} = 2/\lambda$ and $\gamma(\omega;\epsilon) = \frac{2\lambda}{\lambda^2+\omega^2} f(\epsilon)$, which attains exact equality $\gamma(0;\epsilon) = \|g\|_{L^1} f(\epsilon)$ at $\omega = 0$ and strict inequality $\gamma(\omega;\epsilon) < \|g\|_{L^1} f(\epsilon)$ for every $\omega \neq 0$.
+\item[(ii)] \emph{(Exact Saturation Witness)} For the exponential correlator $G(t;\epsilon) = f(\epsilon) e^{-\lambda|t|}$ with $\lambda > 0$ and $f(\epsilon) > 0$, $\|g\|_{L^1} = 2/\lambda$ and $\gamma(\omega;\epsilon) = \frac{2\lambda}{\lambda^2+\omega^2} f(\epsilon)$, which attains exact equality $\gamma(0;\epsilon) = \|g\|_{L^1} f(\epsilon)$ at $\omega = 0$ and strict inequality $\gamma(\omega;\epsilon) < \|g\|_{L^1} f(\epsilon)$ for every $\omega \neq 0$.
 \end{enumerate}
 \end{theorem}
 \begin{proof}
@@ -239,9 +239,76 @@ $\gamma(0;\epsilon) = 2\int_0^\infty e^{-t/(1+\epsilon)}\,dt = 2(1+\epsilon)$, a
 
 Version~1's abstract RIP-U implication remains intact: whenever $\Delta$-MONO, $\CORR$, a non-degeneracy condition $\REG$, and a bridge inequality $\dot{C}_{\Delta,\mathrm{loss}}(\rho) \le C_{\mathrm{RIP}} f(\epsilon) C_\Delta(\rho)$ hold over $\mathcal{F}_\epsilon$, dividing by $C_\Delta(\rho) > 0$ and taking the supremum gives $\kappa_\uparrow(\epsilon) \le C_{\mathrm{RIP}} f(\epsilon)$. We now discharge the bridge assumption in \emph{two complementary regimes}: a sharpened global nonlinear bound on regularized families, and a completely $c_{\min}$-free, $\lambda_{\min}(\sigma)$-free, temperature-uniform linearized RIP-U theorem.
 
+To treat general multi-channel Davies generators $\Lin = -i[H + H_{\mathrm{LS}}, \cdot] + \Lin_D$ from Definition~\ref{def:davies} uniformly in $\epsilon$ (including $\epsilon$-dependent eigenbases of $\Gamma(\omega;\epsilon)$) and to define the KMS Dirichlet form cleanly on all complex observables $O \in M_d(\mathbb{C})$, we first establish the simultaneous $\pm\omega$ unitary diagonalization and exact complex-$O$ KMS Dirichlet identity.
+
+Introduce the KMS inner product and dissipative Dirichlet form:
+\begin{align}
+  \label{eq:kms_dirichlet_def}
+  \langle A, B\rangle_\sigma &:= \Tr(\sigma^{1/2} A^\dagger \sigma^{1/2} B), \qquad
+  \|A\|_{2,\sigma}^2 := \langle A, A\rangle_\sigma, \nonumber\\
+  \Edir_\sigma(O) &:= -\langle O, \Lin_D^\sharp(O)\rangle_\sigma
+  = \operatorname{Re}\bigl(-\langle O, \Lin^\sharp(O)\rangle_\sigma\bigr).
+\end{align}
+The second equality in~\eqref{eq:kms_dirichlet_def} holds identically for all $O \in M_d(\mathbb{C})$: setting $K := H + H_{\mathrm{LS}} = K^\dagger$ (which commutes with $\sigma^{1/2}$), the Hamiltonian Heisenberg part $\Lin_H^\sharp(O) = i[K, O]$ satisfies $\overline{\langle O, [K, O]\rangle_\sigma} = \langle [K, O], O\rangle_\sigma = \Tr(\sigma^{1/2}(O^\dagger K - K O^\dagger)\sigma^{1/2} O) = \Tr(\sigma^{1/2} O^\dagger \sigma^{1/2}(KO - OK)) = \langle O, [K, O]\rangle_\sigma \in \mathbb{R}$, so $-\langle O, \Lin_H^\sharp(O)\rangle_\sigma = -i\langle O, [K, O]\rangle_\sigma \in i\mathbb{R}$ is purely imaginary (and vanishes identically whenever $O = O^\dagger$, giving $\Edir_\sigma(O) = -\langle O, \Lin^\sharp(O)\rangle_\sigma$ for every Hermitian observable).
+
+\begin{proposition}[Simultaneous $\pm\omega$ Multi-Channel Diagonalization and Complex-$O$ KMS Dirichlet Identity]
+\label{prop:multichannel_diag}
+Let $\Lin = -i[H + H_{\mathrm{LS}}, \cdot] + \Lin_D$ be any finite-dimensional KMS-detailed-balance Davies generator as in Definition~\ref{def:davies} with Hermitian couplings $S_\alpha = S_\alpha^\dagger$ ($\alpha = 1,\dots,m$) and rate matrices $\Gamma(\omega;\epsilon) = \Gamma(\omega;\epsilon)^\dagger \succeq 0$ obeying $\Gamma(-\omega;\epsilon) = e^{-\beta\omega}\Gamma(\omega;\epsilon)^T$. Define the $\epsilon$-independent Bohr norm envelopes
+\begin{equation}
+  \label{eq:M_omega_def}
+  M_\omega := \left(\sum_{\beta=1}^m \|S_\beta(\omega)\|_\op^2\right)^{\!1/2} = M_{-\omega}.
+\end{equation}
+\begin{enumerate}
+\item[(i)] \emph{(Simultaneous $\pm\omega$ diagonalization with $\epsilon$-uniform jump-norm bound)} For each $\omega \ge 0$, let $\Gamma(\omega;\epsilon) = U(\omega;\epsilon)\operatorname{diag}(\gamma_1(\omega;\epsilon),\dots,\gamma_m(\omega;\epsilon))U(\omega;\epsilon)^\dagger$ be a unitary eigendecomposition ($\gamma_j(\omega;\epsilon) \ge 0$; at $\omega = 0$, Theorem~\ref{thm:multichannel_omega0}(i) guarantees $U(0;\epsilon) \in O(m)$ real orthogonal). Then $\Gamma(-\omega;\epsilon) = \overline{U(\omega;\epsilon)}\,\operatorname{diag}(e^{-\beta\omega}\gamma_1(\omega;\epsilon),\dots,e^{-\beta\omega}\gamma_m(\omega;\epsilon))\,\overline{U(\omega;\epsilon)}^\dagger$. Defining the rotated eigen-jump operators
+\begin{equation}
+  L_{\omega, j}(\epsilon) := \sum_{\beta=1}^m \overline{U(\omega;\epsilon)_{\beta j}}\, S_\beta(\omega), \qquad
+  L_{-\omega, j}(\epsilon) := \sum_{\beta=1}^m U(\omega;\epsilon)_{\beta j}\, S_\beta(-\omega) = L_{\omega, j}(\epsilon)^\dagger
+\end{equation}
+(with $L_{0, j}(\epsilon) = L_{0, j}(\epsilon)^\dagger$ at $\omega = 0$), each $L_{\omega, j}(\epsilon)$ belongs to $\mathcal{B}_\omega$, the dissipator decomposes identically as
+\begin{equation}
+  \label{eq:mc_diss_decomp}
+  \Lin_D(\rho) = \sum_{\omega \in \mathcal{B}(H)} \sum_{j=1}^m \gamma_j(\omega;\epsilon)\,\mathcal{D}_{L_{\omega,j}(\epsilon)}(\rho),
+  \qquad \gamma_j(-\omega;\epsilon) = e^{-\beta\omega}\gamma_j(\omega;\epsilon),
+\end{equation}
+and Cauchy--Schwarz with unitarity of $U(\omega;\epsilon)$ gives the $\epsilon$-independent operator-norm bound $\|L_{\omega, j}(\epsilon)\|_\op \le M_\omega$ for every $\omega, j, \epsilon$, while $\sum_{j=1}^m \gamma_j(\omega;\epsilon) = \Tr\Gamma(\omega;\epsilon)$.
+\item[(ii)] \emph{(Self-contained complex-$O$ KMS Dirichlet identity)} For every complex observable $O \in M_d(\mathbb{C})$,
+\begin{equation}
+  \label{eq:full_weighted_dirichlet}
+  \Edir_\sigma(O)
+  = -\langle O, \Lin_D^\sharp(O)\rangle_\sigma
+  = \frac{1}{2}\sum_{\omega \in \mathcal{B}(H)} \sum_{j=1}^m \sqrt{\gamma_j(\omega;\epsilon)\gamma_j(-\omega;\epsilon)}\,\|[L_{\omega,j}(\epsilon), O]\|_{2,\sigma}^2 \ge 0.
+\end{equation}
+In the diagonalized-channel case ($\Gamma_{\alpha\beta} = \delta_{\alpha\beta}\gamma_\alpha$), $U(\omega;\epsilon) = I_m$ and $L_{\omega,\alpha}(\epsilon) = S_\alpha(\omega)$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(i) Taking the transpose of $\Gamma(\omega;\epsilon) = U(\omega;\epsilon) D(\omega;\epsilon) U(\omega;\epsilon)^\dagger$ yields $\Gamma(-\omega;\epsilon) = e^{-\beta\omega}\Gamma(\omega;\epsilon)^T = \overline{U(\omega;\epsilon)}(e^{-\beta\omega}D(\omega;\epsilon))\overline{U(\omega;\epsilon)}^\dagger$. Substituting $\gamma_{\alpha\beta}(\omega;\epsilon) = \sum_j \gamma_j(\omega;\epsilon) U_{\alpha j}\overline{U_{\beta j}}$ into Definition~\ref{def:davies} immediately gives~\eqref{eq:mc_diss_decomp} (and the same adjoint-pair formula for $\Lin_D^\sharp$ using $\gamma_{\alpha\beta} = \overline{\gamma_{\beta\alpha}}$). Since $S_\beta(-\omega) = S_\beta(\omega)^\dagger$, $L_{-\omega,j}(\epsilon) = L_{\omega,j}(\epsilon)^\dagger$ (and at $\omega = 0$, $U(0;\epsilon)$ is real so $L_{0,j}(\epsilon)^\dagger = L_{0,j}(\epsilon)$). By Cauchy--Schwarz and $\sum_\beta |U_{\beta j}|^2 = 1$, $\|L_{\omega,j}(\epsilon)\|_\op \le \sum_\beta |U_{\beta j}|\|S_\beta(\omega)\|_\op \le M_\omega$, independent of $\epsilon$.
+
+(ii) Write $s := \sigma^{1/2}$ and fix a single pair $(L, L^\dagger)$ with $L = L_{\omega,j}(\epsilon) \in \mathcal{B}_\omega$ ($\omega \ge 0$) and $q := e^{-\beta\omega/2} \in (0, 1]$, so $s L = q^{-1} L s$, $L s = q s L$, $s L^\dagger = q L^\dagger s$, $L^\dagger s = q^{-1} s L^\dagger$, and $[L^\dagger L, s] = [L L^\dagger, s] = 0$. Expanding $\|[L, O]\|_{2,\sigma}^2 = \Tr(s(O^\dagger L^\dagger - L^\dagger O^\dagger)s(LO - OL))$, commuting $s$ past $L$ and $L^\dagger$, and using trace cyclicity gives
+\[
+  q\|[L, O]\|_{2,\sigma}^2 = \Tr(s O^\dagger s L^\dagger L O) + q^2\Tr(s O^\dagger s O L L^\dagger) - \Tr(s O^\dagger s L^\dagger O L) - q^2\Tr(s O^\dagger s L O L^\dagger).
+\]
+Replacing $(L, q)$ by $(L^\dagger, q^{-1})$ and multiplying by $q^2$ gives
+\[
+  q\|[L^\dagger, O]\|_{2,\sigma}^2 = q^2\Tr(s O^\dagger s L L^\dagger O) + \Tr(s O^\dagger s O L^\dagger L) - q^2\Tr(s O^\dagger s L O L^\dagger) - \Tr(s O^\dagger s L^\dagger O L).
+\]
+Adding the two identities, dividing by~$2$, and multiplying by $\gamma_j(\omega;\epsilon)$ (using $\gamma_j(\omega;\epsilon) q = \sqrt{\gamma_j(\omega;\epsilon)\gamma_j(-\omega;\epsilon)}$ and $\gamma_j(\omega;\epsilon) q^2 = \gamma_j(-\omega;\epsilon)$) yields for each $\omega > 0$ pair
+\[
+  -\bigl\langle O,\, \bigl(\gamma_j(\omega;\epsilon)\mathcal{D}_L^\sharp + \gamma_j(-\omega;\epsilon)\mathcal{D}_{L^\dagger}^\sharp\bigr)(O)\bigr\rangle_\sigma
+  = \frac{1}{2}\sqrt{\gamma_j(\omega;\epsilon)\gamma_j(-\omega;\epsilon)}\bigl(\|[L, O]\|_{2,\sigma}^2 + \|[L^\dagger, O]\|_{2,\sigma}^2\bigr).
+\]
+For $\omega = 0$, $q = 1$ and $L = L^\dagger$, so half of the above gives $-\langle O, \gamma_j(0;\epsilon)\mathcal{D}_L^\sharp(O)\rangle_\sigma = \frac{1}{2}\gamma_j(0;\epsilon)\|[L, O]\|_{2,\sigma}^2$. Summing over all $\omega \in \mathcal{B}(H)$ and $j = 1,\dots,m$ establishes~\eqref{eq:full_weighted_dirichlet} (corroborated on an explicit non-diagonalized $3\times 3$ complex multi-channel witness yielding $\Edir_\sigma^{(\pm\omega)}(O) = 118647/320$ in zero-float SymPy).
+\end{proof}
+
 \begin{theorem}[Sharpened Global Nonlinear $\BRIDGE$-P: Exact Factor-of-$2$ Improvement]
 \label{thm:bridge_p}
-Let $\Delta = \Delta_H$ and let $\mathcal{F}_\epsilon$ satisfy $\REG^+$: for all $\rho \in \mathcal{F}_\epsilon$, $C_{\Delta_H}(\rho) \ge c_{\min} > 0$ and $\rho \succeq p_{\min} I$ ($0 < p_{\min} \le 1/d$). Suppose the Davies dissipator is expressed in eigen-channel form $\Lin_D(\rho) = \sum_{j=1}^{N_B} \gamma_j(\epsilon)\mathcal{D}_{L_j}(\rho)$ with $0 \le \gamma_j(\epsilon) \le \bar{g} f(\epsilon)$ and $M^2 := \max_j \|L_j\|_\op^2$. Then for all $\rho \in \mathcal{F}_\epsilon$,
+Let $\Delta = \Delta_H$, let $\mathcal{F}_\epsilon$ satisfy $\REG^+$ ($C_{\Delta_H}(\rho) \ge c_{\min} > 0$ and $\rho \succeq p_{\min} I$, $0 < p_{\min} \le 1/d$), and assume $\CORR$ (Assumption~\ref{ass:corr}) with $G_{\mathrm{tr}} := \sum_{\alpha=1}^m \|g_{\alpha\alpha}\|_{L^1}$. Then for any multi-channel Davies generator as in Definition~\ref{def:davies} and every $\rho \in \mathcal{F}_\epsilon$,
+\begin{equation}
+  \label{eq:bridge_p_mc}
+  r(\rho) \le C_{\mathrm{RIP}}^{\mathrm{glob,mc}} f(\epsilon), \qquad
+  C_{\mathrm{RIP}}^{\mathrm{glob,mc}} := \frac{2 G_{\mathrm{tr}}\bigl(\sum_{\omega \in \mathcal{B}(H)} M_\omega^2\bigr)\log(1/p_{\min})}{c_{\min}}.
+\end{equation}
+In the eigen-channel parameterization $\Lin_D(\rho) = \sum_{j=1}^{N_B} \gamma_j(\epsilon)\mathcal{D}_{L_j}(\rho)$ with $0 \le \gamma_j(\epsilon) \le \bar{g} f(\epsilon)$ and $\|L_j\|_\op \le M$ (uniformly in $\epsilon$), this specializes to
 \begin{equation}
   \label{eq:bridge_p_sharp}
   r(\rho) \le C_{\mathrm{RIP}}^{\mathrm{glob}} f(\epsilon), \qquad
@@ -250,63 +317,59 @@ Let $\Delta = \Delta_H$ and let $\mathcal{F}_\epsilon$ satisfy $\REG^+$: for all
 and hence $\kappa_\uparrow(\epsilon) \le C_{\mathrm{RIP}}^{\mathrm{glob}} f(\epsilon)$, improving Version~1 Proposition~4.5's constant by an exact factor of~$2$ (from $4 N_B \bar{g} M^2 \log(1/p_{\min}) / c_{\min}$).
 \end{theorem}
 \begin{proof}
-By Theorem~\ref{thm:deriv_identity} and H\"older's inequality for Schatten norms, $\dot{C}_{\Delta_H,\mathrm{loss}}(\rho) = -\Tr(\Lin_D(\rho)(\log\rho - \log\Delta_H[\rho])) \le \|\Lin_D(\rho)\|_1 \|\log\rho - \log\Delta_H[\rho]\|_\infty$. Since $p_{\min} I \preceq \rho \preceq I$ and $\Delta_H$ is unital CPTP, $p_{\min} I \preceq \Delta_H[\rho] \preceq I$ as well; hence by operator monotonicity of $\log$, both $\log\rho$ and $\log\Delta_H[\rho]$ lie in the operator interval $[-\log(1/p_{\min})I,\, 0]$. For any two Hermitian matrices $A, B$ with $-L I \preceq A, B \preceq 0$, subtracting yields $-L I \preceq A - B \preceq L I$ (verified in Lean~4.36.0: \lthm{RatQ.interval_diff_bound}), so $\|\log\rho - \log\Delta_H[\rho]\|_\infty \le \log(1/p_{\min})$ (eliminating Version~1's redundant triangle-inequality factor of~$2$). For each channel, $\|\mathcal{D}_{L_j}(\rho)\|_1 \le \|L_j\rho L_j^\dagger\|_1 + \tfrac{1}{2}\|L_j^\dagger L_j \rho\|_1 + \tfrac{1}{2}\|\rho L_j^\dagger L_j\|_1 \le 2\|L_j\|_\op^2 \|\rho\|_1 = 2\|L_j\|_\op^2$, so $\|\Lin_D(\rho)\|_1 \le 2 N_B \bar{g} M^2 f(\epsilon)$. Dividing by $C_{\Delta_H}(\rho) \ge c_{\min}$ yields~\eqref{eq:bridge_p_sharp} (Lean~4.36.0: \lthm{bridge_global_factor_two_improvement}).
+By Theorem~\ref{thm:deriv_identity} and H\"older's inequality for Schatten norms, $\dot{C}_{\Delta_H,\mathrm{loss}}(\rho) = -\Tr(\Lin_D(\rho)(\log\rho - \log\Delta_H[\rho])) \le \|\Lin_D(\rho)\|_1 \|\log\rho - \log\Delta_H[\rho]\|_\infty$. Since $p_{\min} I \preceq \rho \preceq I$ and $\Delta_H$ is unital CPTP, $p_{\min} I \preceq \Delta_H[\rho] \preceq I$ as well; hence by operator monotonicity of $\log$, both $\log\rho$ and $\log\Delta_H[\rho]$ lie in the operator interval $[-\log(1/p_{\min})I,\, 0]$. For any two Hermitian matrices $A, B$ with $-L I \preceq A, B \preceq 0$, subtracting yields $-L I \preceq A - B \preceq L I$ (verified in Lean~4.36.0: \lthm{RatQ.interval_diff_bound}), so $\|\log\rho - \log\Delta_H[\rho]\|_\infty \le \log(1/p_{\min})$ (eliminating Version~1's redundant triangle-inequality factor of~$2$). For each channel, $\|\mathcal{D}_{L}(\rho)\|_1 \le \|L\rho L^\dagger\|_1 + \tfrac{1}{2}\|L^\dagger L \rho\|_1 + \tfrac{1}{2}\|\rho L^\dagger L\|_1 \le 2\|L\|_\op^2 \|\rho\|_1 = 2\|L\|_\op^2$. In the general multi-channel case, Proposition~\ref{prop:multichannel_diag}(i) and Theorem~\ref{thm:fourier_env}(i) give $\|\Lin_D(\rho)\|_1 \le 2\sum_{\omega} M_\omega^2 \sum_j \gamma_j(\omega;\epsilon) = 2\sum_\omega M_\omega^2 \Tr\Gamma(\omega;\epsilon) \le 2 G_{\mathrm{tr}}(\sum_\omega M_\omega^2) f(\epsilon)$, yielding~\eqref{eq:bridge_p_mc}; in the eigen-channel case $\|\Lin_D(\rho)\|_1 \le 2 N_B \bar{g} M^2 f(\epsilon)$, yielding~\eqref{eq:bridge_p_sharp} (Lean~4.36.0: \lthm{bridge_global_factor_two_improvement}).
 \end{proof}
-
-To eliminate the $c_{\min}^{-1}$ and $\log(1/p_{\min})$ divergences of~\eqref{eq:bridge_p_sharp} near the Gibbs state $\sigma$, we introduce the KMS inner product and Dirichlet form:
-\begin{equation}
-  \langle A, B\rangle_\sigma := \Tr(\sigma^{1/2} A^\dagger \sigma^{1/2} B), \qquad
-  \|A\|_{2,\sigma}^2 := \langle A, A\rangle_\sigma, \qquad
-  \Edir_\sigma(O) := -\langle O, \Lin^\sharp(O)\rangle_\sigma.
-\end{equation}
-For a diagonalized KMS-detailed-balance Davies generator with rates $\gamma_\alpha(\omega;\epsilon) \ge 0$ obeying $\gamma_\alpha(-\omega;\epsilon) = e^{-\beta\omega}\gamma_\alpha(\omega;\epsilon)$, companion record~\cite{ErikssonDaviesInterface2026} (and Section~\ref{sec:omega0} below) establishes the exact termwise-nonnegative weighted commutator identity for all $O \in M_d(\mathbb{C})$,
-\begin{equation}
-  \label{eq:full_weighted_dirichlet}
-  \Edir_\sigma(O) = \frac{1}{2}\sum_{\alpha,\omega} \sqrt{\gamma_\alpha(\omega;\epsilon)\gamma_\alpha(-\omega;\epsilon)}\,\|[S_\alpha(\omega), O]\|_{2,\sigma}^2.
-\end{equation}
 
 \begin{theorem}[Boltzmann--Commutator Cancellation and Temperature-Uniform Linearized RIP-U]
 \label{thm:linearized_ripu}
-Let $\Lin$ be a finite-dimensional KMS-detailed-balance Davies generator with stationary Gibbs state $\sigma \propto e^{-\beta H}$ and Bohr rates obeying $|\gamma_\alpha(\omega;\epsilon)| \le \|g_\alpha\|_{L^1} f(\epsilon)$. Then:
+Let $\Lin = -i[H + H_{\mathrm{LS}}, \cdot] + \Lin_D$ be any finite-dimensional KMS-detailed-balance Davies generator as in Definition~\ref{def:davies} obeying $\CORR$ (Assumption~\ref{ass:corr}), with stationary Gibbs state $\sigma \propto e^{-\beta H}$, rotated eigen-jumps $L_{\omega,j}(\epsilon)$ and eigen-rates $\gamma_j(\omega;\epsilon)$ from Proposition~\ref{prop:multichannel_diag}, $M_\omega$ as in~\eqref{eq:M_omega_def}, and $G_{\mathrm{tr}} := \sum_{\alpha=1}^m \|g_{\alpha\alpha}\|_{L^1}$. Then:
 \begin{enumerate}
-\item[(i)] \emph{($\lambda_{\min}$-free Bohr commutator bound)} For every $\alpha, \omega$ and every $O \in M_d(\mathbb{C})$,
+\item[(i)] \emph{($\lambda_{\min}$-free Bohr commutator bound)} For every $L \in \mathcal{B}_\omega$ (in particular $L = L_{\omega,j}(\epsilon)$ or $S_\alpha(\omega)$) and every $O \in M_d(\mathbb{C})$,
 \begin{equation}
   \label{eq:cosh_comm_bound}
-  \|[S_\alpha(\omega), O]\|_{2,\sigma}^2 \le 4\cosh^2\!\left(\frac{\beta\omega}{4}\right) \|S_\alpha(\omega)\|_\op^2\, \|O\|_{2,\sigma}^2.
+  \|[L, O]\|_{2,\sigma}^2 \le 4\cosh^2\!\left(\frac{\beta\omega}{4}\right) \|L\|_\op^2\, \|O\|_{2,\sigma}^2.
 \end{equation}
-\item[(ii)] \emph{(Exact Boltzmann--commutator cancellation)} Writing $q_\omega := e^{-\beta|\omega|/4} \in (0, 1]$, we have $\sqrt{\gamma_\alpha(\omega;\epsilon)\gamma_\alpha(-\omega;\epsilon)} = q_\omega^2\,\gamma_\alpha(|\omega|;\epsilon)$ and the exact algebraic cancellation
+\item[(ii)] \emph{(Exact Boltzmann--commutator cancellation)} Writing $q_\omega := e^{-\beta|\omega|/4} \in (0, 1]$, we have $\sqrt{\gamma_j(\omega;\epsilon)\gamma_j(-\omega;\epsilon)} = q_\omega^2\,\gamma_j(|\omega|;\epsilon)$ and the exact algebraic cancellation
 \begin{equation}
   \label{eq:boltzmann_cancel}
-  \frac{1}{2}\sqrt{\gamma_\alpha(\omega;\epsilon)\gamma_\alpha(-\omega;\epsilon)} \cdot 4\cosh^2\!\left(\frac{\beta\omega}{4}\right)
-  = \frac{1}{2}\bigl(1 + e^{-\beta|\omega|/2}\bigr)^2 \gamma_\alpha(|\omega|;\epsilon)
-  \le 2\,\gamma_\alpha(|\omega|;\epsilon),
+  \frac{1}{2}\sqrt{\gamma_j(\omega;\epsilon)\gamma_j(-\omega;\epsilon)} \cdot 4\cosh^2\!\left(\frac{\beta\omega}{4}\right)
+  = \frac{1}{2}\bigl(1 + e^{-\beta|\omega|/2}\bigr)^2 \gamma_j(|\omega|;\epsilon)
+  \le 2\,\gamma_j(|\omega|;\epsilon),
 \end{equation}
 where the prefactor $\frac{1}{2}(1 + e^{-\beta|\omega|/2})^2 \in (\frac{1}{2}, 2]$ attains its \emph{strict global maximum $2$ uniquely at $\omega = 0$} (for $\beta > 0$) and decays strictly toward $\frac{1}{2}$ as $\beta|\omega| \to \infty$.
-\item[(iii)] \emph{(Temperature-uniform, $c_{\min}$-free, $\lambda_{\min}$-free linearized RIP-U)} Consequently, the KMS Dirichlet spectral norm obeys
+\item[(iii)] \emph{(Temperature-uniform, $c_{\min}$-free, $\lambda_{\min}$-free linearized RIP-U)} Consequently, the KMS Dirichlet spectral norm of the self-adjoint positive-semidefinite operator $-\Lin_D^\sharp$ obeys the general multi-channel bound
 \begin{align}
   \label{eq:lin_ripu_dirichlet}
-  \lambda_{\max}(-\Lin^\sharp)
+  \lambda_{\max}(-\Lin_D^\sharp)
   := \sup_{O \neq 0} \frac{\Edir_\sigma(O)}{\|O\|_{2,\sigma}^2}
-  &\le \frac{1}{2}\sum_{\alpha,\omega}\bigl(1 + e^{-\beta|\omega|/2}\bigr)^2 \|g_\alpha\|_{L^1} \|S_\alpha(\omega)\|_\op^2\, f(\epsilon) \nonumber\\
-  &\le 2\left(\sum_{\alpha,\omega} \|g_\alpha\|_{L^1} \|S_\alpha(\omega)\|_\op^2\right) f(\epsilon).
+  &\le \frac{1}{2}\sum_{\omega \in \mathcal{B}(H)}\bigl(1 + e^{-\beta|\omega|/2}\bigr)^2 G_{\mathrm{tr}}\, M_\omega^2\, f(\epsilon) \nonumber\\
+  &\le 2\, G_{\mathrm{tr}}\left(\sum_{\omega \in \mathcal{B}(H)} M_\omega^2\right) f(\epsilon),
+\end{align}
+and in the diagonalized-channel case ($\Gamma_{\alpha\beta} = \delta_{\alpha\beta}\gamma_\alpha$) the tighter channelwise bound
+\begin{align}
+  \label{eq:lin_ripu_diag}
+  \lambda_{\max}(-\Lin_D^\sharp)
+  &\le \frac{1}{2}\sum_{\alpha,\omega}\bigl(1 + e^{-\beta|\omega|/2}\bigr)^2 \|g_{\alpha\alpha}\|_{L^1} \|S_\alpha(\omega)\|_\op^2\, f(\epsilon) \nonumber\\
+  &\le 2\left(\sum_{\alpha,\omega} \|g_{\alpha\alpha}\|_{L^1} \|S_\alpha(\omega)\|_\op^2\right) f(\epsilon).
 \end{align}
 In particular, for every Hermitian single-Bohr-sector perturbation $X \in \mathcal{B}_\nu \oplus \mathcal{B}_{-\nu}$ ($\nu > 0$, $X \neq 0$, $O := \sigma^{-1/2} X \sigma^{-1/2}$), where the BKM-to-KMS factor $\phi(\beta\nu) = (\beta\nu/2)/\sinh(\beta\nu/2)$ cancels identically~\cite{ErikssonDaviesInterface2026}, the linearized coherence-loss ratio $r_{\mathrm{lin}}(X) := \lim_{\eta\to 0} r(\sigma + \eta X)$ satisfies
 \begin{equation}
   \label{eq:lin_ripu_rate}
   r_{\mathrm{lin}}(X) = \frac{2\Edir_\sigma(O)}{\|O\|_{2,\sigma}^2}
-  \le 4\left(\sum_{\alpha,\omega} \|g_\alpha\|_{L^1} \|S_\alpha(\omega)\|_\op^2\right) f(\epsilon).
+  \le 4\, G_{\mathrm{tr}}\left(\sum_{\omega \in \mathcal{B}(H)} M_\omega^2\right) f(\epsilon)
 \end{equation}
+(with $G_{\mathrm{tr}}\sum_\omega M_\omega^2$ replaced by $\sum_{\alpha,\omega}\|g_{\alpha\alpha}\|_{L^1}\|S_\alpha(\omega)\|_\op^2$ when $\Gamma$ is diagonal).
 \end{enumerate}
 \end{theorem}
 \begin{proof}
-(i) Set $Y := \sigma^{1/4} O \sigma^{1/4}$, so $\|O\|_{2,\sigma} = \|Y\|_\HS$. Because $H S_\alpha(\omega) = S_\alpha(\omega)(H - \omega)$, we have $\sigma^{1/4} S_\alpha(\omega) = e^{+\beta\omega/4} S_\alpha(\omega) \sigma^{1/4}$ and $S_\alpha(\omega)\sigma^{1/4} = e^{-\beta\omega/4}\sigma^{1/4} S_\alpha(\omega)$. Therefore $\sigma^{1/4}(S_\alpha(\omega) O)\sigma^{1/4} = e^{+\beta\omega/4} S_\alpha(\omega) Y$ and $\sigma^{1/4}(O S_\alpha(\omega))\sigma^{1/4} = e^{-\beta\omega/4} Y S_\alpha(\omega)$. By the Hilbert--Schmidt triangle inequality and $\|AY\|_\HS, \|YA\|_\HS \le \|A\|_\op \|Y\|_\HS$,
+(i) Set $Y := \sigma^{1/4} O \sigma^{1/4}$, so $\|O\|_{2,\sigma} = \|Y\|_\HS$. Because $L \in \mathcal{B}_\omega$ satisfies $H L = L(H - \omega)$, we have $\sigma^{1/4} L = e^{+\beta\omega/4} L \sigma^{1/4}$ and $L\sigma^{1/4} = e^{-\beta\omega/4}\sigma^{1/4} L$. Therefore $\sigma^{1/4}(L O)\sigma^{1/4} = e^{+\beta\omega/4} L Y$ and $\sigma^{1/4}(O L)\sigma^{1/4} = e^{-\beta\omega/4} Y L$. By the Hilbert--Schmidt triangle inequality and $\|AY\|_\HS, \|YA\|_\HS \le \|A\|_\op \|Y\|_\HS$,
 \[
-  \|[S_\alpha(\omega), O]\|_{2,\sigma}
-  \le \bigl(e^{\beta\omega/4} + e^{-\beta\omega/4}\bigr)\|S_\alpha(\omega)\|_\op \|Y\|_\HS
-  = 2\cosh\!\left(\frac{\beta\omega}{4}\right)\|S_\alpha(\omega)\|_\op \|O\|_{2,\sigma}.
+  \|[L, O]\|_{2,\sigma}
+  \le \bigl(e^{\beta\omega/4} + e^{-\beta\omega/4}\bigr)\|L\|_\op \|Y\|_\HS
+  = 2\cosh\!\left(\frac{\beta\omega}{4}\right)\|L\|_\op \|O\|_{2,\sigma}.
 \]
-(ii) By~\eqref{eq:kms_matrix}, $\gamma_\alpha(-\omega) = e^{-\beta\omega}\gamma_\alpha(\omega)$, so for both $\omega \ge 0$ and $\omega < 0$ we have $\sqrt{\gamma_\alpha(\omega)\gamma_\alpha(-\omega)} = e^{-\beta|\omega|/2}\gamma_\alpha(|\omega|) = q_\omega^2 \gamma_\alpha(|\omega|)$. Multiplying by $4\cosh^2(\beta\omega/4) = (q_\omega + q_\omega^{-1})^2$ gives the exact cancellation $(q_\omega + q_\omega^{-1})^2 q_\omega^2 = (1 + q_\omega^2)^2 \le 4$, with strict inequality $< 4$ for every $0 < q_\omega < 1$ (verified in Lean~4.36.0: \lthm{RatQ.boltzmann_commutator_cancellation}, \lthm{RatQ.boltzmann_prefactor_le_four}, \lthm{RatQ.boltzmann_prefactor_strict_lt_four}).
-(iii) Substituting~\eqref{eq:cosh_comm_bound} and~\eqref{eq:boltzmann_cancel} into~\eqref{eq:full_weighted_dirichlet} and applying $\gamma_\alpha(|\omega|;\epsilon) \le \|g_\alpha\|_{L^1} f(\epsilon)$ yields~\eqref{eq:lin_ripu_dirichlet} (Lean~4.36.0: \lthm{linearized_ripu_temperature_uniform_bound}), and multiplying by~$2$ gives~\eqref{eq:lin_ripu_rate}.
+(ii) By Proposition~\ref{prop:multichannel_diag}(i), $\gamma_j(-\omega;\epsilon) = e^{-\beta\omega}\gamma_j(\omega;\epsilon)$, so for both $\omega \ge 0$ and $\omega < 0$ we have $\sqrt{\gamma_j(\omega;\epsilon)\gamma_j(-\omega;\epsilon)} = e^{-\beta|\omega|/2}\gamma_j(|\omega|;\epsilon) = q_\omega^2 \gamma_j(|\omega|;\epsilon)$. Multiplying by $4\cosh^2(\beta\omega/4) = (q_\omega + q_\omega^{-1})^2$ gives the exact cancellation $(q_\omega + q_\omega^{-1})^2 q_\omega^2 = (1 + q_\omega^2)^2 \le 4$, with strict inequality $< 4$ for every $0 < q_\omega < 1$ (verified in Lean~4.36.0: \lthm{RatQ.boltzmann_commutator_cancellation}, \lthm{RatQ.boltzmann_prefactor_le_four}, \lthm{RatQ.boltzmann_prefactor_strict_lt_four}).
+(iii) Substituting~\eqref{eq:cosh_comm_bound} and~\eqref{eq:boltzmann_cancel} into~\eqref{eq:full_weighted_dirichlet} and applying $\|L_{\omega,j}(\epsilon)\|_\op \le M_\omega$ together with $\sum_{j=1}^m \gamma_j(|\omega|;\epsilon) = \Tr\Gamma(|\omega|;\epsilon) \le G_{\mathrm{tr}} f(\epsilon)$ (Theorem~\ref{thm:fourier_env}(i)) yields~\eqref{eq:lin_ripu_dirichlet} (and for diagonal $\Gamma$, $\gamma_\alpha(|\omega|;\epsilon) \le \|g_{\alpha\alpha}\|_{L^1} f(\epsilon)$ gives~\eqref{eq:lin_ripu_diag}; Lean~4.36.0: \lthm{linearized_ripu_temperature_uniform_bound}). Multiplying by~$2$ gives~\eqref{eq:lin_ripu_rate}.
 \end{proof}
 
 \begin{remark}[No Blow-Up and Maximum at $\omega = 0$]
@@ -352,7 +415,7 @@ $S_\alpha(0)^\dagger = \sum_E \Pi_E S_\alpha^\dagger \Pi_E = S_\alpha(0)$, and s
 Let $\Gamma(\omega) = (\gamma_{\alpha\beta}(\omega))_{\alpha,\beta=1}^m$ satisfy positivity $\Gamma(\omega) = \Gamma(\omega)^\dagger \succeq 0$ and KMS detailed balance~\eqref{eq:kms_matrix}, and let $S_\alpha = S_\alpha^\dagger$. Then:
 \begin{enumerate}
 \item[(i)] Setting $\omega = 0$ in~\eqref{eq:kms_matrix} gives $\Gamma(0)^T = \Gamma(0)$; combined with $\Gamma(0)^\dagger = \Gamma(0)$, this forces $\Gamma(0)$ to be \emph{real symmetric positive semidefinite} ($\operatorname{Im}\gamma_{\alpha\beta}(0) = 0$ and $\gamma_{\alpha\beta}(0) = \gamma_{\beta\alpha}(0)$).
-\item[(ii)] Writing any real spectral factorization $\Gamma(0) = \sum_{r=1}^m \mu_r v^{(r)} (v^{(r)})^T$ ($\mu_r \ge 0$, $v^{(r)} \in \mathbb{R}^m$) and defining the \emph{Hermitian} eigen-jump operators $K_r := \sum_{\alpha=1}^m v_\alpha^{(r)} S_\alpha(0)$ ($K_r^\dagger = K_r$, $[K_r, \sigma^{1/2}] = 0$), the multi-channel $\omega = 0$ Dirichlet form satisfies the exact identity for every complex observable $O \in M_d(\mathbb{C})$ (Hermitian or non-Hermitian):
+\item[(ii)] Writing any real spectral factorization $\Gamma(0) = \sum_{r=1}^m \mu_r v^{(r)} (v^{(r)})^T$ ($\mu_r \ge 0$, $v^{(r)} \in \mathbb{R}^m$) and defining the \emph{Hermitian} eigen-jump operators $K_r := \sum_{\alpha=1}^m v_\alpha^{(r)} S_\alpha(0)$ ($K_r^\dagger = K_r$, $[K_r, \sigma^{1/2}] = 0$), the multi-channel $\omega = 0$ dissipative Dirichlet form $\Edir_\sigma^{(0)}(O) := -\langle O, (\Lin_D^{(0)})^\sharp(O)\rangle_\sigma = \operatorname{Re}(-\langle O, (\Lin^{(0)})^\sharp(O)\rangle_\sigma)$ satisfies the exact identity for every complex observable $O \in M_d(\mathbb{C})$ (Hermitian or non-Hermitian):
 \begin{equation}
   \label{eq:multichannel_omega0}
   \Edir_\sigma^{(0)}(O)
@@ -372,6 +435,15 @@ In the single-channel case ($m = 1$), this specializes to $\Edir_\sigma^{(0)}(O)
 \end{align*}
 Multiplying by $\frac{\mu_r}{2}$ and summing over $r = 1,\dots,m$ yields~\eqref{eq:multichannel_omega0} (verified over $M_d(\mathbb{Q}[i])$ in Lean~4.36.0: \lthm{omega0_single_channel_dirichlet_identity}, \lthm{omega0_multichannel_dirichlet_identity}).
 \end{proof}
+
+\begin{example}[Explicit $d=3$ Multi-Channel Complex Witness]
+\label{ex:mc_witness}
+To make our exact verification check directly auditable from the manuscript, take $d = 3$, $\sigma^{1/2} = \operatorname{diag}(\tfrac{3}{5}, \tfrac{2}{5}, \tfrac{1}{5})$, $S_1(0) = \operatorname{diag}(1, -1, 2)$, $S_2(0) = \operatorname{diag}(0, 2, -1)$, real symmetric PSD rate matrix $\Gamma(0) = \bigl(\begin{smallmatrix} 5 & -4 \\ -4 & 14 \end{smallmatrix}\bigr) = 2\binom{1}{1}\binom{1}{1}^T + 3\binom{1}{-2}\binom{1}{-2}^T$ (so $K_1 = S_1(0) + S_2(0) = \operatorname{diag}(1,1,1)$ and $K_2 = S_1(0) - 2S_2(0) = \operatorname{diag}(1,-5,4)$), and the non-Hermitian complex observable
+\[
+  O = \begin{pmatrix} 1+i & 2-3i & i \\ -1+2i & 3 & 4+i \\ 2 & -i & 1-2i \end{pmatrix}.
+\]
+Direct evaluation of all three forms in~\eqref{eq:multichannel_omega0} gives the exact rational identity $\Edir_\sigma^{(0)}(O) = \frac{20817}{50}$ (and for the non-diagonalized complex $\omega > 0$ check of Proposition~\ref{prop:multichannel_diag} with $U = \frac{1}{5}\bigl(\begin{smallmatrix} 3 & 4i \\ 4i & 3 \end{smallmatrix}\bigr)$, $\gamma_1 = \frac{7}{2}$, $\gamma_2 = \frac{3}{4}$, $q = \frac{1}{2}$, $\sigma^{1/2} = \operatorname{diag}(1, \frac{1}{2}, \frac{1}{4})$, and the same $O$, both sides equal $\frac{118647}{320}$).
+\end{example}
 
 \begin{theorem}[Refutation of Version~1 Appendix~A's Non-Hermitian Claim and Complex Non-KMS Counterexample]
 \label{thm:nonherm_refute}
@@ -430,7 +502,7 @@ with equality if and only if $\beta\omega = 0$ (the $\omega = 0$ sector or infin
   \label{fig:sech_boltzmann}
 \end{figure}
 
-At exact rational $r = e^{-\beta\omega/2} \in \{1/2, 1/3, 1/4, 1/5\}$, Theorem~\ref{thm:sech_law} gives $\Edir_\sigma^{(\pm\omega)}/\Edir_{\mathrm{naive}}^{(\pm\omega)} \in \{4/5, 3/5, 8/17, 5/13\}$ (relative overestimation errors $20\%$, $40\%$, $52.94\%$, $61.54\%$), analytically explaining Version~1 Remark~5.10's numerical findings (Figure~\ref{fig:sech_boltzmann}(a)).
+At exact rational $r = e^{-\beta\omega/2} \in \{1/2, 1/3, 1/4, 1/5\}$, Theorem~\ref{thm:sech_law} gives $\Edir_\sigma^{(\pm\omega)}/\Edir_{\mathrm{naive}}^{(\pm\omega)} \in \{4/5, 3/5, 8/17, 5/13\}$ (fractional reductions $1 - \Edir_\sigma^{(\pm\omega)}/\Edir_{\mathrm{naive}}^{(\pm\omega)} = 1 - \sech(\beta\omega/2)$ of $20\%$, $40\%$, $52.94\%$, and $61.54\%$; equivalently, relative overestimations $(\Edir_{\mathrm{naive}}^{(\pm\omega)} - \Edir_\sigma^{(\pm\omega)})/\Edir_\sigma^{(\pm\omega)} = \cosh(\beta\omega/2) - 1$ of $25\%$, $66.67\%$, $112.50\%$, and $160\%$), analytically explaining Version~1 Remark~5.10's numerical findings (Figure~\ref{fig:sech_boltzmann}(a)).
 
 \section{Spectral Diagonalization, Witness Floors, and Nonlinear Two-Level Bounds}
 \label{sec:floors}
@@ -486,14 +558,16 @@ where $g(u) := \frac{1+2\sqrt{u}}{2}\log(1+2\sqrt{u}) + \frac{1-2\sqrt{u}}{2}\lo
   \qquad \forall \rho \in \mathcal{D}_+(\mathbb{C}^2),\; C_{\Delta_H}(\rho) > 0,
 \end{equation}
 and the lower bound is sharp: $\inf_{\rho \in \mathcal{D}_+(\mathbb{C}^2),\, C_{\Delta_H}(\rho) > 0} r^{(0)}(\rho) = 2\Gamma_0$ as $|c| \to 0$.
-\item[(ii)] \emph{(Full-rank $2\times 2$ block-direct-sum states in arbitrary dimension $d$)} For any non-degenerate $d$-level Davies system and any full-rank state $\rho = \bigoplus_{b=1}^K q_b \rho_b \oplus \rho_{\mathrm{diag}}$ composed of $2\times 2$ coherent blocks $\rho_b \in \mathcal{D}_+(\mathbb{C}^2)$ on disjoint energy pairs $\{j_b, k_b\}$ (weights $q_b > 0$) plus optional full-rank diagonal spectators $\rho_{\mathrm{diag}}$,
+\item[(ii)] \emph{(Full-rank $2\times 2$ block-direct-sum states in arbitrary dimension $d$)} For any non-degenerate $d$-level Davies system and any full-rank state $\rho = \bigoplus_{b=1}^K q_b \rho_b \oplus \rho_{\mathrm{diag}}$ composed of $2\times 2$ blocks $\rho_b \in \mathcal{D}_+(\mathbb{C}^2)$ on disjoint energy pairs $\{j_b, k_b\}$ (weights $q_b > 0$) plus optional full-rank diagonal spectators $\rho_{\mathrm{diag}}$ satisfying $C_{\Delta_H}(\rho) > 0$ (so the coherent-block index set $\{b : c_b \neq 0\}$ is nonempty) and $\Gamma_{j_b k_b}^{(0)} > 0$ on every coherent block $b$ with $c_b \neq 0$,
 \begin{equation}
+  \label{eq:block_mlsi_floor}
   r(\rho) \ge r^{(0)}(\rho) > \min_{b:\, c_b \neq 0} 2\Gamma_{j_b k_b}^{(0)} = \min_{b:\, c_b \neq 0} \|\Delta s_{j_b k_b}\|_{\Gamma(0)}^2.
 \end{equation}
+(If only $\Gamma_{j_b k_b}^{(0)} \ge 0$ is assumed on coherent blocks, the weak inequality $r(\rho) \ge r^{(0)}(\rho) \ge \min_{b:\, c_b \neq 0} 2\Gamma_{j_b k_b}^{(0)}$ holds, with equality $0 = 0$ when $\Gamma_{j_b k_b}^{(0)} = 0$ on every coherent block.)
 \end{enumerate}
 \end{theorem}
 \begin{proof}
-(i) The eigenvalues of $\rho$ are $\frac{1}{2} \pm r_0$ and those of $\Delta_H[\rho] = \operatorname{diag}(p, 1-p)$ are $\frac{1}{2} \pm a$, so $C_{\Delta_H}(\rho) = \Tr(\rho\log\rho) - \Tr(\Delta_H[\rho]\log\Delta_H[\rho]) = g(r_0^2) - g(a^2)$ since $\log\Delta_H[\rho]$ is diagonal. Under $\Lin^{(0)}$ alone, the diagonal populations stay constant while $c(t) = c\,e^{-\Gamma_0 t}$, so $u(t) := a^2 + |c|^2 e^{-2\Gamma_0 t}$ obeys $\dot{u}(0) = -2\Gamma_0 |c|^2 = -2\Gamma_0(r_0^2 - a^2)$, giving~\eqref{eq:qubit_exact_nonlinear}. Setting $x = 2\sqrt{u} \in (0, 1)$, direct differentiation gives
+(i) The eigenvalues of $\rho$ are $\frac{1}{2} \pm r_0$ and those of $\Delta_H[\rho] = \operatorname{diag}(p, 1-p)$ are $\frac{1}{2} \pm a$, so $C_{\Delta_H}(\rho) = \Tr(\rho\log\rho) - \Tr(\Delta_H[\rho]\log\Delta_H[\rho]) = g(r_0^2) - g(a^2)$ since $\log\Delta_H[\rho]$ is diagonal. Under $\Lin^{(0)} = -i[H + H_{\mathrm{LS}}, \cdot] + \Lin_D^{(0)}$, the diagonal populations stay constant while the diagonal Hamiltonian commutator $-i[H + H_{\mathrm{LS}}, \cdot]$ only rotates the phase of $c(t)$ (contributing $0$ to $\dot{C}_{\Delta_H,\mathrm{loss}}$ by Theorem~\ref{thm:deriv_identity}) and $\Lin_D^{(0)}$ damps the modulus as $|c(t)| = |c|\,e^{-\Gamma_0 t}$; thus $u(t) := a^2 + |c|^2 e^{-2\Gamma_0 t}$ obeys $\dot{u}(0) = -2\Gamma_0 |c|^2 = -2\Gamma_0(r_0^2 - a^2)$, giving~\eqref{eq:qubit_exact_nonlinear}. Setting $x = 2\sqrt{u} \in (0, 1)$, direct differentiation gives
 \begin{equation}
   g'(u) = \frac{1}{2\sqrt{u}}\log\!\left(\frac{1+2\sqrt{u}}{1-2\sqrt{u}}\right) = 2\sum_{n=0}^\infty \frac{4^n}{2n+1}\, u^n,
   \qquad
@@ -552,7 +626,7 @@ Nonlinear floor & \textsc{[Proved]} ($2\times 2$ blocks); \textsc{[Open]} ($d \g
 Core / KMS (11) & \lthm{RatQ.interval_diff_bound}, \lthm{boltzmann_commutator_cancellation}, \lthm{boltzmann_prefactor_le_four}, \lthm{boltzmann_prefactor_strict_lt_four}, \lthm{sech_ratio_eq_one_iff}, \lthm{mTrace_mul_comm}, \lthm{kmsInner_eq_doubleSum}, \lthm{kmsNormSq_nonneg}, \lthm{kmsNormSq_eq_zero_iff}, \lthm{kmsNormSq_dag}, \lthm{kmsNormSq_comm_dag_of_herm} & Standard finite-dimensional Schatten norm inequalities and matrix square-root functional calculus on $M_d(\mathbb{C})$. \\
 Sec.~\ref{sec:davies} (6) & \lthm{energyPinch_idempotent}, \lthm{energyPinch_self_adjoint}, \lthm{davies_bohr_sector_invariant}, \lthm{davies_commutes_energyPinch}, \lthm{qubit_deltaX_noncommute_witness}, \lthm{qubit_deltaX_coherence_creation_witness} & (A1) Data processing for $S(\rho\|\tau)$ under CPTP $T_s$~\cite{Lindblad1975,MullerHermesReeb2017} (Thm.~\ref{thm:delta_mono}(iii)); (A2) Integral Fr\'echet derivative~\eqref{eq:frechet_log} of $\log$ (Thm.~\ref{thm:deriv_identity}, exact $-\log(3/2)$ checked in zero-float SymPy). \\
 Sec.~\ref{sec:corr} (3) & \lthm{discrete_fourier_envelope_bound}, \lthm{lorentzian_zero_freq_saturation}, \lthm{stretching_memory_corr_falsifier} & (A3) Continuous $L^1(\mathbb{R})$ Fourier integral triangle inequality and $\int_0^\infty \cos(\omega t)e^{-\lambda t}\,dt = \lambda/(\lambda^2+\omega^2)$ (Thm.~\ref{thm:fourier_env}, checked in SymPy). \\
-Sec.~\ref{sec:ripu} (5) & \lthm{bridge_global_factor_two_improvement}, \lthm{linearized_ripu_temperature_uniform_bound}, \lthm{qutrit_directionality_exact_ratio}, \lthm{qutrit_directionality_eta_1_32_lt_1e3}, \lthm{qutrit_dark_subspace_kappa_down_zero} & (A4) Schatten H\"older/trace-norm inequality $\|\mathcal{D}_L(\rho)\|_1 \le 2\|L\|_\op^2$ and operator monotonicity of $\log$ (Thm.~\ref{thm:bridge_p}); KMS--BKM $\phi(\beta\nu)$ cancellation~\cite{ErikssonDaviesInterface2026}. \\
+Sec.~\ref{sec:ripu} (5) & \lthm{bridge_global_factor_two_improvement}, \lthm{linearized_ripu_temperature_uniform_bound}, \lthm{qutrit_directionality_exact_ratio}, \lthm{qutrit_directionality_eta_1_32_lt_1e3}, \lthm{qutrit_dark_subspace_kappa_down_zero} & (A4) Unitary eigendecomposition of $\Gamma(\omega;\epsilon)$ (Prop.~\ref{prop:multichannel_diag}), Schatten H\"older/trace-norm inequality $\|\mathcal{D}_L(\rho)\|_1 \le 2\|L\|_\op^2$ and operator monotonicity of $\log$ (Thm.~\ref{thm:bridge_p}); KMS--BKM $\phi(\beta\nu)$ cancellation~\cite{ErikssonDaviesInterface2026}. \\
 Sec.~\ref{sec:omega0} (9) & \lthm{omega0_commutes_with_s}, \lthm{omega0_single_channel_dirichlet_identity}, \lthm{kms_omega0_matrix_real_symmetric}, \lthm{omega0_multichannel_dirichlet_identity}, \lthm{omega0_nonhermitian_refutes_v1_appendixA}, \lthm{omega0_complex_nonkms_gamma_breaks_stationarity}, \lthm{omega0_paired_kms_nonhermitian_identity}, \lthm{bohr_pair_exact_sech_law}, \lthm{bohr_pair_sech_rational_witnesses} & Real spectral factorization of real symmetric PSD $\Gamma(0)$ over $\mathbb{R}^m$ (Thm.~\ref{thm:multichannel_omega0}(ii); complex-matrix identity verified directly over $M_d(\mathbb{Q}[i])$ for arbitrary real eigen-channels). \\
 Sec.~\ref{sec:floors} (4) & \lthm{omega0_kernel_iff_commutant}, \lthm{omega0_diagonal_spectral_formula}, \lthm{omega0_uniform_floor_and_witness_C1}, \lthm{nonlinear_two_level_block_and_taylor_convexity} & (A5) Convergence of the power series $g'(u) = 2\sum_{n\ge 0} \frac{4^n}{2n+1}u^n$ and mean value theorem on $(0, 1/4)$ (Thm.~\ref{thm:nonlinear_floor}; term-by-term monomial strict convexity proved in Lean, symbolic $g''(u)$ and sample strict inequalities checked in zero-float SymPy). \\
 \bottomrule
@@ -560,13 +634,13 @@ Sec.~\ref{sec:floors} (4) & \lthm{omega0_kernel_iff_commutant}, \lthm{omega0_dia
 \end{table}
 
 \paragraph{Machine-checked verification and reproduction.}
-All artifacts are archived under the MIT license at \url{https://github.com/lluiseriksson/rip-u-omega-zero-davies-v2} (release tag \texttt{v1.0.0}). Independent reproduction requires only Lean~4.36.0 (zero Mathlib) and Python~3.12 with \texttt{sympy} and \texttt{pytest}:
+All artifacts are archived under the MIT license at \url{https://github.com/lluiseriksson/rip-u-omega-zero-davies-v2} (release tag \texttt{v1.0.1}). Independent reproduction requires only Lean~4.36.0 (zero Mathlib) and Python~3.12 with \texttt{sympy} and \texttt{pytest}:
 {\footnotesize\begin{verbatim}
 cd lean && lean -DwarningAsError=true -o RIPUOmegaZero.olean RIPUOmegaZero.lean
 LEAN_PATH=. lean -DwarningAsError=true AuditAxioms.lean
 python src/ast_zero_float_audit.py && python src/exact_verify.py && pytest -W error -v
 \end{verbatim}}
-The axiom audit confirms that all 38 theorems depend strictly on standard Lean axioms within \texttt{[propext, Classical.choice, Quot.sound]} with zero \texttt{sorry}, zero warnings, and zero \texttt{native\_decide}. The AST zero-float audit confirms zero floating-point literals or evaluators across \texttt{src/} and \texttt{tests/}, and all 5 symbolic/rational suites pass (6/6 \texttt{pytest -W error}), reproducing every exact quantity reported in Sections~\ref{sec:davies}--\ref{sec:floors} (including the multi-channel complex Dirichlet check $\Edir_\sigma^{(0)}(O) = 20817/50$, the $\Delta_X$ loss rates $-\log(3/2)$ and $-2/5$, the $\sech$ rational benchmark table $\{1, 4/5, 3/5, 8/17, 5/13\}$, and $g''(1/16) = 64/3 - 16\log 3 > 0$).
+The axiom audit confirms that all 38 theorems depend strictly on standard Lean axioms within \texttt{[propext, Classical.choice, Quot.sound]} with zero \texttt{sorry}, zero warnings, and zero \texttt{native\_decide}. The AST zero-float audit confirms zero floating-point literals or evaluators across \texttt{src/} and \texttt{tests/}, and all 5 symbolic/rational suites pass (6/6 \texttt{pytest -W error}), reproducing every exact quantity reported in Sections~\ref{sec:davies}--\ref{sec:floors} (including the multi-channel complex Dirichlet checks $\Edir_\sigma^{(0)}(O) = 20817/50$ and $\Edir_\sigma^{(\pm\omega)}(O) = 118647/320$, the $\Delta_X$ loss rates $-\log(3/2)$ and $-2/5$, the $\sech$ rational benchmark table $\{1, 4/5, 3/5, 8/17, 5/13\}$, and $g''(1/16) = 64/3 - 16\log 3 > 0$).
 
 \bibliographystyle{plain}
 \bibliography{references}

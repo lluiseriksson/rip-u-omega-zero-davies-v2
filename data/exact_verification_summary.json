@@ -25,6 +25,8 @@
   },
   "suite_4_omega0_multichannel_sech": {
     "multichannel_E_exact": "20817/50",
+    "multichannel_nonzero_omega_E_exact": "118647/320",
+    "hamiltonian_skew_adjoint_re_zero": true,
     "v1_appendixA_refutation_E": "0",
     "v1_appendixA_refutation_rhs": "1/4",
     "paired_recovery_E": "1/2",
